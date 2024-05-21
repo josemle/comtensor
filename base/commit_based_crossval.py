@@ -1,3 +1,4 @@
+import utils.session
 from abc import ABC, abstractmethod
 from base.crossval import BaseCrossval
 from utils import run_in_subprocess, functools
